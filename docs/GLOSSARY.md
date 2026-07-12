@@ -6,6 +6,8 @@
 
 ## Terms
 
+If the project has no specialized vocabulary yet, state that explicitly here.
+
 | Term | Meaning | Notes |
 | --- | --- | --- |
 | Example term | Replace with the project meaning | Add boundaries or caveats |

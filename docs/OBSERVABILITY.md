@@ -6,6 +6,8 @@
 
 ## Critical Journeys
 
+If this project has no runtime telemetry yet, state that explicitly here.
+
 - Journey 1
 - Journey 2
 

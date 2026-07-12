@@ -28,12 +28,19 @@
 - Current implementation shape and tradeoffs: `docs/DESIGN.md`
 - Interfaces and contracts: `docs/API.md`
 - Entities, lifecycle, and migration concerns: `docs/DATA_MODEL.md`
+- Domain terms and naming rules: `docs/GLOSSARY.md`
+- Decisions and ADRs: `docs/DECISIONS.md`, `docs/adr/`
+- Risks and assumptions: `docs/RISKS.md`
+- Direction and priorities: `docs/ROADMAP.md`
+- Notable release history: `CHANGELOG.md`
 - Internal security controls: `docs/SECURITY.md`
 - Public vulnerability reporting policy: `SECURITY.md`
 - Validation strategy and required checks: `docs/TESTING.md`
 - Runtime ownership and operations: `docs/OPERATIONS.md`
 - Monitoring and diagnosis: `docs/OBSERVABILITY.md`
-- Rollout, rollback, and release management: `docs/DEPLOYMENT.md`, `docs/RELEASE.md`, `docs/runbooks/*`
+- Rollout, rollback, and environment promotion: `docs/DEPLOYMENT.md`
+- Versioning and the release process: `docs/RELEASE.md`
+- Incident response and rollback execution: `docs/runbooks/*`
 - Contribution and review workflow: `CONTRIBUTING.md`, `CODEOWNERS`, `.github/*`
 - Document set rules and ownership: `docs/HARNESS_GUIDE.md`, `docs/INDEX.md`
 - Feature delivery packets: `docs/specs/*`
@@ -61,5 +68,6 @@
 
 - Changed behavior is reflected in docs.
 - Document structure changes are reflected in `docs/INDEX.md`.
-- Validation evidence is captured.
-- Remaining risks or follow-ups are recorded.
+- Decisions meeting the bar in `docs/DECISIONS.md` are recorded as ADRs.
+- Validation evidence (commands run and their outcomes) is included in the pull request description or task summary, per `docs/TESTING.md`.
+- Remaining risks or follow-ups are recorded in `docs/RISKS.md` or `TODO.md`.
