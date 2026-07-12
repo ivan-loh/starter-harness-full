@@ -6,7 +6,11 @@
 
 ## Scope
 
+If the current implementation is too small to need a separate design doc, state that explicitly here and keep the detail in `docs/ARCHITECTURE.md`.
+
 Explain what part of the current implementation this design covers.
+
+Boundary rule: if a fact would survive a rewrite of the implementation, it belongs in `docs/ARCHITECTURE.md`. This document describes how the current code achieves that architecture.
 
 ## Current Solution
 

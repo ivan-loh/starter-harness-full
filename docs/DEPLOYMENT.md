@@ -6,6 +6,8 @@
 
 ## Pipeline
 
+If this project is not yet deployed anywhere, state that explicitly here.
+
 Describe the path from commit to deployed artifact.
 
 ## Promotion Flow
@@ -23,3 +25,7 @@ Describe the path from commit to deployed artifact.
 
 - Check 1
 - Check 2
+
+## Rollback
+
+Document the default rollback mechanism and how quickly it takes effect. Per-incident rollback execution follows `docs/runbooks/rollback-template.md`.

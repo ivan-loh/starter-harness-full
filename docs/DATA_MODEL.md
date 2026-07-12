@@ -6,6 +6,8 @@
 
 ## Core Entities
 
+If this project has no persistent data model, state that explicitly here.
+
 | Entity | Purpose | Owner | Notes |
 | --- | --- | --- | --- |
 | ExampleEntity | Replace with actual purpose | Replace owner | Replace notes |

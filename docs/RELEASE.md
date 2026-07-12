@@ -6,6 +6,8 @@
 
 ## Release Model
 
+If this project does not yet cut releases, state that explicitly here.
+
 Describe whether releases are calendar-based, semantic, continuous, or milestone-based.
 
 ## Versioning Rules
@@ -17,7 +19,7 @@ Explain what increments a major, minor, or patch version.
 - Prepare notes
 - Verify build artifacts
 - Confirm rollout readiness
-- Publish release record
+- Publish the release record and add the release entry to `CHANGELOG.md`
 
 ## Hotfix Process
 
