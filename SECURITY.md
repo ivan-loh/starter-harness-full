@@ -1,32 +1,28 @@
-# Security Policy
+<!-- Template stub: enable GitHub Private Vulnerability Reporting (Settings -> Advanced Security) for public repos, replace the default branch and fallback contact below, then delete this comment. Note: deleting this file causes GitHub to promote docs/SECURITY.md to the Security Policy tab. -->
 
-> Purpose: Provide the public-facing process for reporting vulnerabilities in this project.
-> When to update: When reporting channels, response expectations, supported versions, or disclosure policy changes.
-> Owner: {{OWNER_NAME}}.
+# Security Policy
 
 ## Supported Versions
 
-Document which branches or releases receive security fixes.
+Security fixes apply to the latest commit on `{{DEFAULT_BRANCH}}` (and the latest release once versioned releases begin).
 
-## Reporting A Vulnerability
+## Reporting a Vulnerability
 
-- Preferred contact: `security@replace-me.example`
-- Alternate contact: `replace-with-private-channel`
-- Do not open public issues for unpatched vulnerabilities.
+Do **not** open a public GitHub issue for unpatched security vulnerabilities.
 
-## What To Include
+- **Public repositories (preferred):** Use GitHub **Private Vulnerability Reporting** via the **Security** tab -> **Advisories** -> **Report a vulnerability**.
+- **Private repositories / fallback:** Contact the maintainers privately via `{{SECURITY_CONTACT}}`.
 
-- Affected component or version
-- Reproduction steps
-- Impact and exploitability
-- Suggested mitigations if known
+## What to Include
+
+- Affected component, version, or commit SHA
+- Minimal reproduction steps or proof of concept
+- Potential impact and any suggested mitigation
 
 ## Response Expectations
 
-- Acknowledge within: `TODO`
-- Triage within: `TODO`
-- Coordinate disclosure before public release
+- We aim to acknowledge reports within 3–5 business days (best effort) and coordinate remediation before public disclosure.
 
 ## Related Documents
 
-- Internal security model and controls: `docs/SECURITY.md`
+- Security model and engineering controls: [docs/SECURITY.md](docs/SECURITY.md)

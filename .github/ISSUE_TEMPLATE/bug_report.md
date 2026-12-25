@@ -1,33 +1,31 @@
 ---
 name: Bug report
-about: Report a defect with enough context to reproduce and triage it.
+about: Report a reproducible defect or unexpected behavior
 title: "[Bug] "
 labels: bug
-assignees: ""
 ---
+
+<!-- Do not report unpatched security vulnerabilities or paste secrets/tokens here. Use the Security tab instead. -->
 
 ## Summary
 
-Describe the problem in one paragraph.
+<!-- Briefly describe what went wrong. -->
 
-## Steps To Reproduce
+## Environment
 
-1. Step 1
-2. Step 2
-3. Step 3
+<!-- Branch/commit/version, OS/browser/runtime, and local vs staging/production. -->
 
-## Expected Behavior
+## Reproduction Steps
 
-What should have happened?
+<!-- Exact steps to reproduce:
+1. ...
+2. ...
+3. ... -->
 
-## Actual Behavior
+## Expected vs Actual Behavior
 
-What happened instead?
-
-## Impact
-
-Who is affected and how severe is it?
+<!-- What should happen vs what actually happened. -->
 
 ## Evidence
 
-Logs, screenshots, traces, or other supporting details.
+<!-- Paste error messages, logs, failing commands, or screenshots (redact secrets and PII). -->

@@ -1,8 +1,9 @@
 # Roadmap
 
-> Purpose: Show near-term and longer-term project direction beyond the current task list.
-> When to update: When priorities, milestones, sequencing, or decision gates change.
-> Owner: {{OWNER_NAME}}.
+> Owns: Coarse directional sequencing (`Now` / `Next` / `Later`) and milestone decision gates. Update when: top priorities or release milestones shift.
+> Template stub: replace with real project facts and delete this line.
+
+Coarse outcomes only — tactical tasks live in GitHub Issues, active feature plans in `docs/plans/`, and risks/debt in [docs/RISKS.md](RISKS.md). If confirmed unused (e.g., tracking solely in GitHub Projects or Linear), confirm with the owner before deleting this file and its `docs/INDEX.md` entry.
 
 ## Now
 
@@ -16,9 +17,10 @@
 
 ## Later
 
+*(Not committed — coding agents must **not** implement `Later` items proactively without promotion to `Now`.)*
+
 - Future idea 1
-- Future idea 2
 
-## Notes
+## Decision Gates
 
-Capture explicit decision gates here. Assumptions and dependencies live in `docs/RISKS.md`.
+- Example gate: Prototype -> Production hardening (CI green, [docs/SECURITY.md](SECURITY.md) baselines verified, rollback tested). Track blocking assumptions and dependencies in [docs/RISKS.md](RISKS.md).

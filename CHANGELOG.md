@@ -1,21 +1,11 @@
 # Changelog
 
-> Purpose: Record notable project changes over time in a curated, release-oriented format.
-> When to update: When a change is user-visible, operationally meaningful, or important for maintainers to track across releases.
-> Owner: {{OWNER_NAME}}.
+This changelog follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) grouping using whatever versioning scheme this project chooses (SemVer, CalVer, or dated continuous releases).
 
-This changelog is intended to follow Keep a Changelog and Semantic Versioning principles.
+Pre-release or continuously deployed repos may record only notable milestones under `[Unreleased]` (or confirm with the owner before deleting this file and its `docs/INDEX.md` entry until external releases begin).
 
 ## [Unreleased]
 
 ### Added
 
-- Initial scaffold setup.
-
-### Changed
-
-- None yet.
-
-### Fixed
-
-- None yet.
+- Initial repository scaffold.
