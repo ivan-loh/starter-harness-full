@@ -1,7 +1,8 @@
-blank_issues_enabled: false
-# TODO: after generating your repository, add a contact link that routes
-# security reports to this repository's security policy page, for example:
+blank_issues_enabled: true
+# GitHub automatically surfaces SECURITY.md and Private Vulnerability Reporting in the
+# New Issue chooser — do not add a duplicate hardcoded security policy contact link here.
+# Optional: uncomment contact_links for Discussions or external support channels.
 # contact_links:
-#   - name: Report a security vulnerability
-#     url: https://github.com/<owner>/<repo>/security/policy
-#     about: Do not open public issues for unpatched vulnerabilities.
+#   - name: Discussions
+#     url: https://github.com/<owner>/<repo>/discussions
+#     about: Ask questions or discuss ideas before opening an issue.

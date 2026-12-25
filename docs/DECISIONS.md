@@ -1,26 +1,24 @@
 # Decisions
 
-> Purpose: Govern how architecture and process decisions are recorded and tracked over time.
-> When to update: When ADR rules, statuses, or indexing conventions change.
-> Owner: {{OWNER_NAME}}.
+> Owns: ADR threshold, status lifecycle, human approval rule, and chronological ADR index. Update when: a new ADR is proposed, accepted, superseded, or deprecated.
+> Template stub: replace with real project facts and delete this line.
 
-## When To Write An ADR
+## When to Write an ADR
 
-Write an ADR for long-lived decisions that materially affect architecture, operations, security, or delivery workflow.
+- Write an ADR for hard-to-reverse or high blast-radius choices: stack selection, architecture boundaries, data model shifts, auth/trust boundaries, vendor lock-in, or workflow changes.
+- Skip ADRs for easily reversible local refactors or tactical implementation details.
 
 ## Status Model
 
-- Proposed
-- Accepted
-- Superseded
-- Deprecated
+- `Proposed` — drafted and open for review (coding agents may draft `Proposed` ADRs).
+- `Accepted` / `Rejected` / `Superseded` / `Deprecated` — **only a human owner** approves final status transitions (link both directions when superseding).
 
 ## Index
 
-- `adr/0000-template.md`: starter ADR template
+- Add entries as `- [0001-short-title](adr/0001-short-title.md) — Status (<YYYY-MM-DD>)`.
 
 ## Rules
 
-- Prefer one ADR per significant decision.
-- Supersede old ADRs instead of silently rewriting history.
-- Link the accepted ADR from the architecture or relevant operational docs.
+- Start from [docs/adr/0000-template.md](adr/0000-template.md) and save as `docs/adr/<NNNN>-<short-title>.md`.
+- Keep each ADR short and focused on one decision; supersede instead of rewriting history.
+- Link accepted ADRs from [docs/ARCHITECTURE.md](ARCHITECTURE.md) or the affected owning doc.

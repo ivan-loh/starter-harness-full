@@ -1,28 +1,26 @@
 ---
 name: Feature request
-about: Propose a new capability with clear scope and outcome.
+about: Propose a new capability or product change
 title: "[Feature] "
 labels: enhancement
-assignees: ""
 ---
+
+<!-- Keep this brief. For Medium/Large features, promote to docs/plans/<YYYY-MM-DD>-<slug>.md before coding. -->
 
 ## Problem
 
-What problem are we trying to solve?
+<!-- Describe the user or business problem being solved. -->
 
 ## Desired Outcome
 
-What should be true if this feature succeeds?
+<!-- Describe what should change for users or operators. -->
 
-## Scope
+## Acceptance Criteria
 
-What is in scope and out of scope?
-
-## Success Criteria
-
+<!-- Observable outcomes that define done:
 - Criterion 1
-- Criterion 2
+- Criterion 2 -->
 
-## Dependencies Or Constraints
+## Scope & Constraints
 
-List any known technical, product, or operational constraints.
+<!-- Include non-goals, key dependencies, or technical/security constraints. -->
